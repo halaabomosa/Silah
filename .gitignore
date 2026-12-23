@@ -1,0 +1,23 @@
+# Operating system and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.iml
+
+# Secrets: never commit these
+*.jks
+*.keystore
+key.properties
+google-services.json
+.env
+secrets.h
+
+# Build output (the app and android folders have their own .gitignore too)
+.dart_tool/
+app/build/
+firmware/**/build/
+firmware/host-test/hosttest
+firmware/host-test/hosttest.exe
+firmware/host-test/trace.txt

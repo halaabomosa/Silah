@@ -1,0 +1,17 @@
+{
+  "rules": {
+    "devices": {
+      "$id": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        "sessions": { ".indexOn": ["ts"] }
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    }
+  }
+}
